@@ -53,12 +53,10 @@ That gap — between the speed of payment innovation and the pace of risk model 
 
 ## Outputs
 
-| File | Description |
-|------|-------------|
-| `01_overview.png` | Italy vs EU peers, payment mix evolution, contactless adoption |
-| `02_bnpl_deepdive.png` | BNPL volume, users, average ticket size — the micro-credit revolution |
-| `03_regional_divide.png` | Regional adoption index + North–South gap over time |
-| `04_strategic_implications.png` | Digital vs cash crossover + payment mix 2018 vs 2024 |
+![](01_overview.png)
+![](02_bnpl_deepdive.png)
+![](03_regional_divide.png)
+![](04_strategic_implications.png)
 
 ---
 
